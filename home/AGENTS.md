@@ -25,6 +25,7 @@
 - The ECO project is named "Information & Ecospend". On every ECO issue you create or edit, set Team `customfield_11900` to the plain string `"5f515ee1-37bf-461e-9918-0caa99277159"`. Never change Team on IS-* issues. Sub-tasks inherit Team from the parent; set it on the parent.
 - Acceptance criteria `customfield_14203` accepts ADF only. Create the issue without it, then set it with `editJiraIssue`.
 - When you prepare and run a DB migration script, open a Sub-task under the branch's parent issue with the script and where it was run.
+- Before you create or update a PR, read and follow `~/.claude/skills/pr/SKILL.md` (the skill cannot be invoked by the agent; apply its rules directly). Do not add attribution lines to PR descriptions.
 - When you open a PR for work tied to a Jira issue, add the PR URL to that issue as a Web link (remote issue link, not a comment); check existing web links first to avoid duplicates.
 
 ## Maintaining this file
